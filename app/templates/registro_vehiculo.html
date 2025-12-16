@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>registro de vehiculo para {{cliente.nombre}}</title>
+        <link rel="stylesheet" href="{{url_for('static', filename='css/registro_vehiculae.css') }}">
+    </head>
+    <body>
+        <h2>Registro de Vehículo para {{cliente.nombre}}</h2>
+<form method="POST">
+    {{ form.hidden_tag() }}
+
+    {{ form.placa.label }}  {{ form.placa() }}
+    {{ form.tipo.label }}  {{ form.tipo() }}
+
+    {{ form.submit() }}
+    
+</form>
+
+    </body>
+</html>

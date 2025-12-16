@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehículos Registrados</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/vehiculos.css') }}">
+</head>
+<body>
+    <h2>Vehículos Registrados</h2>
+    <ul>
+        {% for vehiculo in vehiculos %}
+            <li>
+                Placa: {{vehiculo.id}}{{ vehiculo.placa }} - Tipo: {{ vehiculo.tipo }} - Cliente: {{ vehiculo.cliente_id }}
+                <a href="{{ url_for('seleccionar_servicio', vehiculo_id=vehiculo.id) }}">Agregar Servicio</a>
+            </li>
+        {% endfor %}
+    </ul>
+    <a href="{{ url_for('registro_clientes') }}">Registrar Nuevo Cliente</a>
+    <a href="{{ url_for('ver_clientes') }}">Ver Clientes</a>
+    <a href="{{url_for('ver_lavados') }}">ver lavados</a>
+</body>
+</html>

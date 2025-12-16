@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bienvenido</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+    <h1>Bienvenido al Sistema del Autolavado</h1>
+    <a href="{{ url_for('registro_clientes') }}">Registrarse</a>
+
+    <h2>ya estas registrado? puedes buscar tu registro atravez de tu placa aqui</h2>
+    <a href="{{url_for('buscar_vehiculo')}}">Buscar</a>
+</body>
+</html>

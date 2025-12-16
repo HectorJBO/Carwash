@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lavadoterminado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+    <form method="POST">
+        <h2>Finalizar Lavado</h2>
+        <input type="text" name="nombre" placeholder="Nombre del cliente" required>
+        <input type="email" name="email" placeholder="Correo del cliente" required>
+        <button type="submit">Enviar notificación</button>
+    </form>
+</body>
+</html>

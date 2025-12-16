@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Cliente</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/registrocliente.css') }}">
+</head>
+<body>
+    <h1>!!Bienvenido registarte!!</h1>
+   <form method="POST">
+    {{ form.hidden_tag() }}
+    
+    {{ form.nombre.label }} {{ form.nombre() }}
+    {{ form.apellido.label }} {{ form.apellido() }}
+    {{ form.numero.label }} {{ form.numero() }}
+    {{ form.correo.label }} {{ form.correo() }}
+    
+    {{ form.submit() }}
+</form>
+</body>
+</html>

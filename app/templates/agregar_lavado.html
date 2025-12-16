@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seleccionar Servicio</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/seleccion_servicios.css') }}">
+    <script>
+        function actualizarPrecio() {
+            const tipoServicio = document.getElementById("tipo_servicio").value;
+            let precio = 0;
+
+            if (tipoServicio === "Lavado Básico") {
+                precio = 100;
+            } else if (tipoServicio === "Lavado Completo") {
+                precio = 150;
+            } else if (tipoServicio === "Lavado y Cera") {
+                precio = 200;
+            }
+
+            document.getElementById("precio").value = precio;
+        }
+    </script>
+</head>
+<body>
+    <h2>Seleccionar Servicio para la Placa: {{ placa }}</h2>
+    <form method="POST">
+        <label>Tipo de Servicio:</label>
+        <select id="tipo_servicio" name="tipo_servicio" onchange="actualizarPrecio()">
+            <option value="Lavado Básico">Lavado Básico - $100</option>
+            <option value="Lavado Completo">Lavado Completo - $150</option>
+            <option value="Lavado y Cera">Lavado y Cera - $200</option>
+        </select><br>
+
+          <label for="precio">Precio:</label>
+  <input type="number" id="precio" name="precio" step="0.01" required readonly><br>
+
+  <label for="promo">Código promocional (opcional):</label>
+  <input type="text" name="promo">
+
+  <input type="submit" value="Lavar">
+    </form>
+</body>
+</html>

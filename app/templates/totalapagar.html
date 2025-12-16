@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head> 
+    <meta charset="UTF-8">
+    <title>pago</title>  
+    <link rel="stylesheet" href="{{url_for('static', filename='css/clientes.css') }}"> 
+</head>
+{% if total %}
+  <h1>servicio agregado lo atenderemos en seguida</h1>
+  <h2>Total a pagar: C${{ total }}</h2>
+{% endif %}
+<a href="/">Volver</a>
+</html>
+

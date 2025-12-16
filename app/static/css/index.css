@@ -1,0 +1,52 @@
+body {
+    background-image: url(../images/autolavado.jpeg);
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1, h2 {
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+    color: #15297c;
+    margin: 0;
+    padding: 0 10px;
+}
+
+a, input[type=text], input[type=email] {
+    padding: 10px 20px;
+    border: 2px solid #0d95ad;
+    text-decoration: none;
+    color: blue;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: all 0.3s;
+    background: white;
+    width: 150px;
+    text-align: center;
+}
+
+a:hover, input[type=text]:hover {
+    background-color: blue;
+    color: #fff;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    padding: 10px 20px;
+    border: 2px solid blue;
+    color: blue;
+    font-weight: 400;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}

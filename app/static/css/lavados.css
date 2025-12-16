@@ -1,0 +1,75 @@
+body {
+    background-image: url(../images/autolavado.jpeg);
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #15297c;
+    margin-bottom: 20px;
+    font-size: 2em;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    width: 90%;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+li {
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+a {
+    text-decoration: none;
+    color: #15297c;
+    font-weight: bold;
+    border: 2px solid #15297c;
+    padding: 5px 15px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+a:hover {
+    background-color: #15297c;
+    color: #ffffff;
+}
+
+a[href*="registro_clientes"] {
+    background-color: #15297c;
+    color: #ffffff;
+    border: none;
+    padding: 10px 30px;
+    font-size: 1em;
+    margin-bottom: 20px;
+}
+
+a[href*="registro_clientes"]:hover {
+    background-color: #0f1d56;
+}

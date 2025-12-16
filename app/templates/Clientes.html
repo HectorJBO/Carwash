@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes Registrados</title> 
+    <link rel="stylesheet" href="{{url_for('static', filename='css/clientes.css') }}"> 
+</head>
+<body>
+    <h2>Clientes Registrados</h2>
+<ul>
+    {% for cliente in clientes %}
+        <li>
+            ID: {{ cliente.id }} -{{ cliente.nombre }} {{ cliente.apellido }} - {{ cliente.numero }} - {{ cliente.correo }}
+            <a href="{{ url_for('registrar_vehiculo', cliente_id=cliente.id) }}">Registrar Vehículo</a>
+        </li>
+    {% endfor %}
+</ul>
+
+<a href="{{ url_for('registro_clientes') }}">Registrar Nuevo Cliente</a>
+<a href="{{ url_for('ver_vehiculos') }}">Ver Vehículos</a>
+<a href="{{url_for('ver_lavados') }}">ver lavados</a>
+
+</body>
+</html>
+

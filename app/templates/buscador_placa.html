@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Buscar Vehículo</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/buscador_placa.css') }}">
+</head>
+<body>
+    <h2>Buscar Vehículo por Placa</h2>
+    <form method="POST">
+        <label>Placa del Vehículo:</label>
+        <input type="text" name="placa" required>
+        <button type="submit">Buscar</button>
+    </form>
+</body>
+</html>

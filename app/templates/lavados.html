@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lavados Registrados</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/lavados.css') }}">
+</head>
+<body>
+    <h2>Lavados Registrados</h2>
+    <ul>
+        {% for lavado in lavados %}
+            <li>
+                ID: {{ lavado.id }} - 
+                Fecha: {{ lavado.fecha }} - 
+                Tipo de Servicio: {{ lavado.tipo_servicio }} - 
+                Precio: ${{ lavado.precio }} - 
+                Vehículo ID: {{ lavado.vehiculo_id }}
+            </li>
+        {% endfor %}
+    </ul>
+    <a href="{{ url_for('ver_clientes') }}">Ver Clientes</a>
+    <a href="{{ url_for('ver_vehiculos') }}">Ver Vehículos</a>
+</body>
+</html>
